@@ -1,0 +1,36 @@
+MISSÃO MASCOTE — jogo para crianças, Android e iPhone (PWA)
+
+1) PUBLICAR (uma vez só, grátis)
+   Opção mais fácil — Netlify Drop:
+   - No computador, descompacte este .zip.
+   - Acesse https://app.netlify.com/drop e arraste a PASTA "foco-app" para a página.
+   - Crie a conta grátis quando pedir, para o site não expirar.
+   - Você recebe um endereço https (ex.: https://nome-qualquer.netlify.app).
+   Alternativa — GitHub Pages: crie um repositório, envie os arquivos da pasta
+   e ative Settings > Pages.
+
+2) INSTALAR NO ANDROID (Chrome)
+   - Abra o endereço no Chrome.
+   - Toque em "Instalar app" (ou menu ⋮ > Instalar app / Adicionar à tela inicial).
+
+3) INSTALAR NO IPHONE (Safari)
+   - Abra o endereço no SAFARI (não funciona pelo Chrome no iPhone).
+   - Toque em Compartilhar (quadrado com seta) > "Adicionar à Tela de Início".
+
+O app abre em tela cheia, funciona sem internet e guarda os dados só no aparelho.
+Faça backup semanal: Loja > Área dos pais > Ajustes > Exportar.
+Para atualizar o app, publique os arquivos novos no mesmo endereço.
+
+PRIMEIRO USO
+- Um adulto cria a senha de 4 números (protege a Área dos pais).
+- A criança escolhe e batiza o mascote.
+- Aceite as missões sugeridas e ajuste depois em Loja > Área dos pais.
+- Cadastre 2 ou 3 prêmios de verdade combinados com a criança.
+
+NOVO: MISSÕES COM FOTO
+- Área dos pais > Missões > "Exigir foto" ao criar a missão (aparece 📷).
+- A criança toca na missão, abre a câmera e tira a foto; a missão fica "esperando o adulto".
+- O adulto confirma em Área dos pais > Aprovar (toque na foto para ampliar). Recusar apaga a foto e a criança pode tentar de novo.
+- As fotos ficam só neste aparelho, em tamanho reduzido, e são apagadas após 7 dias. Não entram no backup.
+- Limite: a foto não prova que a ação foi feita agora (alguns aparelhos permitem escolher foto da galeria). Use em poucas missões (lição, quarto) e mantenha a confiança nas demais.
+- Se você já instalou o app, feche e abra duas vezes para receber a atualização.
